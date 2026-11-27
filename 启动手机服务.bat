@@ -22,5 +22,5 @@ echo 如 Windows 弹出防火墙提示，请选择“专用网络”允许。
 echo 按 Ctrl+C 可停止服务。
 echo.
 
-"%~dp0Windows\小明智能体\resources\node\node.exe" server\index.ts
+"%~dp0Windows\小明智能体\resources\node\node.exe" "%~dp0Windows\小明智能体\resources\app\server\index.ts"
 pause
